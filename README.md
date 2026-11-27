@@ -28,7 +28,7 @@ Edit `window.RTAQ_LINKS` at the top of `assets/js/data.js`:
 ```js
 window.RTAQ_LINKS = {
   arxiv: "https://arxiv.org/abs/xxxx.xxxxx",
-  code: "https://github.com/minjaechoics/RTAQ",
+  code: "https://github.com/kaist-flexml-lab/RTAQ",
   checkpoints: "https://huggingface.co/<org>"
 };
 ```

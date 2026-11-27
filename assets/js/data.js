@@ -5,7 +5,7 @@
    ========================================================================= */
 window.RTAQ_LINKS = {
   arxiv: "",        // e.g. "https://arxiv.org/abs/xxxx.xxxxx"
-  code: "https://github.com/minjaechoics/RTAQ",
+  code: "https://github.com/kaist-flexml-lab/RTAQ",
   checkpoints: "https://huggingface.co/collections/minjaechoi/rtaq"
 };
 
